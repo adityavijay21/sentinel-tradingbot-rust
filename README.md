@@ -84,13 +84,13 @@ The service exposes the following endpoints for monitoring and interaction.
 
 ```bash
 # Check the bot's health
-curl https://<your-shuttle-url>/health
+curl https://nseapi-xgyq.shuttle.app/health
 
 # Get a full performance report
-curl https://<your-shuttle-url>/report
+curl https://nseapi-xgyq.shuttle.app/report
 
 # Force a buy order for Reliance Industries
-curl -X POST https://<your-shuttle-url>/buy/RELIANCE
+curl -X POST https://nseapi-xgyq.shuttle.app/buy/RELIANCE
 ```
 
 -----
