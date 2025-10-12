@@ -1,11 +1,11 @@
 
-# Sentinel Trader: Automated NSE Paper Trading Bot
+# Automated NSE Paper Trading Bot
 
 [](https://www.rust-lang.org/)
 [](https://opensource.org/licenses/MIT)
 [](https://www.shuttle.rs/)
 
-**Sentinel Trader** is a high-performance, automated paper trading bot engineered in Rust for the Indian National Stock Exchange (NSE). It leverages a hybrid strategy combining quantitative technical analysis with real-time news sentiment analysis to make informed, autonomous trading decisions.
+**Sentinel Trading Bot** is a high-performance, automated paper trading bot engineered in Rust for the Indian National Stock Exchange (NSE). It leverages a hybrid strategy combining quantitative technical analysis with real-time news sentiment analysis to make informed, autonomous trading decisions.
 
 This project is designed as a simulation tool to backtest and observe algorithmic trading strategies in a risk-free environment. It operates during NSE market hours, manages a virtual portfolio, and exposes a comprehensive RESTful API for real-time monitoring and control.
 
