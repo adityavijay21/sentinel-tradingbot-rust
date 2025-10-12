@@ -107,7 +107,7 @@ curl -X POST https://nseapi-xgyq.shuttle.app/buy/RELIANCE
 1.  **Clone the repository:**
 
     ```bash
-    git clone <your-repository-url>
+    git clone https://github.com/adityavijay21/sentinel-tradingbot-rust.git
     cd nseapi
     ```
 
